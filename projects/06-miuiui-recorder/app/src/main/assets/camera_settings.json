@@ -1,0 +1,694 @@
+{
+  "拍照": [
+    {
+      "type": "heading",
+      "title": "画质与水印"
+    },
+    {
+      "type": "photoStamp",
+      "title": "拍照水印",
+      "displayKey": "watermark.enabled",
+      "detail": "关"
+    },
+    {
+      "type": "page",
+      "title": "照片质量",
+      "displayKey": "photo.quality",
+      "detail": "高"
+    },
+    {
+      "type": "heading",
+      "title": "拍摄辅助"
+    },
+    {
+      "type": "toggle",
+      "title": "扫描二维码",
+      "key": "photo.qr",
+      "default": "true",
+      "summary": "后置拍照时自动识别。点击倍率左侧的二维码图标，可查看、复制内容或打开网页。"
+    },
+    {
+      "type": "page",
+      "title": "拍照方式"
+    },
+    {
+      "type": "page",
+      "title": "专业拍照显示"
+    }
+  ],
+  "录像": [
+    {
+      "type": "heading",
+      "title": "画面"
+    },
+    {
+      "type": "stamp",
+      "title": "录像水印"
+    },
+    {
+      "type": "choice",
+      "title": "录像色调曲线",
+      "key": "video.tone",
+      "options": [
+        "系统默认",
+        "Rec.709",
+        "Log",
+        "Flat"
+      ],
+      "default": "系统默认",
+      "summary": "由镜头支持的 Camera2 色调曲线处理预览与成片"
+    },
+    {
+      "type": "page",
+      "title": "视频编码",
+      "displayKey": "video.codec",
+      "detail": "H.264"
+    },
+    {
+      "type": "choice",
+      "title": "60 帧细节处理",
+      "key": "video.detailMode60",
+      "options": [
+        "自然",
+        "轻度锐化",
+        "关闭"
+      ],
+      "default": "自然"
+    },
+    {
+      "type": "heading",
+      "title": "音频"
+    },
+    {
+      "type": "usbCapabilities",
+      "title": "USB 麦克风"
+    },
+    {
+      "type": "choice",
+      "title": "录音设备",
+      "key": "audio.input",
+      "options": ["自动", "系统默认", "手机麦克风", "USB UAC", "蓝牙麦克风"],
+      "optionSummaries": {
+        "自动": "根据 USB 直采开关选择输入方式",
+        "系统默认": "由 Android 选择输入设备，跳过应用的 USB 直采",
+        "手机麦克风": "使用手机内置麦克风",
+        "USB UAC": "优先直采 USB 麦克风，不可用时回退到系统录音",
+        "蓝牙麦克风": "需要耳机支持通话或 LE 音频输入"
+      },
+      "default": "自动"
+    },
+    {
+      "type": "toggle",
+      "title": "实时耳返",
+      "key": "audio.monitor.enabled",
+      "default": "false",
+      "summary": "录像预览和录制中可监听所选耳机。"
+    },
+    {
+      "type": "monitorDevice",
+      "title": "耳返输出设备"
+    },
+    {
+      "type": "toggle",
+      "title": "USB 音频直采（UAC）",
+      "key": "uac.enabled",
+      "default": "true",
+      "summary": "录音设备设为「自动」时生效。麦克风不可用或断开时回退到系统录音。"
+    },
+    {
+      "type": "choice",
+      "title": "直采位深",
+      "key": "uac.bits",
+      "options": ["自动（跟随设备）", "16 bit", "24 bit", "32 bit"],
+      "optionSummaries": {
+        "自动（跟随设备）": "成片保留直采位深、采样率和声道数",
+        "16 bit": "兼顾存储空间和播放兼容性",
+        "24 bit": "保留 24 位 PCM，部分系统相册可能无声，请使用支持 ipcm 的播放器",
+        "32 bit": "保留 32 位整数 PCM，部分系统相册可能无声，请使用支持 ipcm 的播放器"
+      },
+      "default": "自动（跟随设备）"
+    },
+    {
+      "type": "choice",
+      "title": "直采采样率",
+      "key": "uac.rate",
+      "options": [
+        "自动（跟随设备）",
+        "44100 Hz",
+        "48000 Hz",
+        "96000 Hz",
+        "192000 Hz"
+      ],
+      "default": "自动（跟随设备）"
+    },
+    {
+      "type": "choice",
+      "title": "直采声道",
+      "key": "uac.channels",
+      "options": [
+        "自动（跟随设备）",
+        "单声道",
+        "立体声"
+      ],
+      "default": "自动（跟随设备）"
+    },
+    {
+      "type": "choice",
+      "title": "内置麦克风音源",
+      "key": "audio.phone.unprocessed",
+      "options": ["false", "true"],
+      "optionLabels": {
+        "false": "系统默认",
+        "true": "优先原声"
+      },
+      "optionSummaries": {
+        "false": "使用手机常规录音方式，由系统决定是否降噪和自动调节增益。",
+        "true": "优先采集未经系统处理的声音。设备不支持时，尝试使用处理较少的音源。"
+      },
+      "default": "true"
+    },
+    {
+      "type": "page",
+      "title": "音频处理",
+      "displayKey": "audio.fx.enabled",
+      "detail": "关"
+    }
+  ],
+  "通用": [
+    {
+      "type": "heading",
+      "title": "取景与状态"
+    },
+    {
+      "type": "diagnostics",
+      "title": "设备兼容性诊断"
+    },
+    {
+      "type": "page",
+      "title": "参考线",
+      "displayKey": "guide.style",
+      "detail": "无"
+    },
+    {
+      "type": "toggle",
+      "title": "录制省电显示",
+      "key": "general.screenoff",
+      "default": "true",
+      "summary": "录像时连续 3 分钟无操作，降低亮度并显示黑色遮罩。点击恢复。"
+    },
+    {
+      "type": "page",
+      "title": "保留相机状态",
+      "summary": "启动相机时使用上次的功能设置，而不是每次都重置为初始状态"
+    },
+    {
+      "type": "heading",
+      "title": "操作与声音"
+    },
+    {
+      "type": "page",
+      "title": "功能布局"
+    },
+    {
+      "type": "page",
+      "title": "界面配色"
+    },
+    {
+      "type": "choice",
+      "title": "磨砂玻璃效果",
+      "key": "camera.glass",
+      "default": "自动",
+      "options": ["自动", "开启", "关闭"],
+      "optionSummaries": {
+        "自动": "根据设备性能和省电状态调整背景模糊",
+        "开启": "优先使用实时模糊，过热或性能不足时自动降低效果",
+        "关闭": "使用深色半透明背景"
+      }
+    },
+    {
+      "type": "page",
+      "title": "快门声音",
+      "displayKey": "sound.style",
+      "detail": "质感"
+    },
+    {
+      "type": "toggle",
+      "title": "相机声音",
+      "key": "sound.enabled",
+      "default": "true",
+      "summary": "成功拍照后播放所选快门音效。"
+    },
+    {
+      "type": "page",
+      "title": "音量键功能"
+    },
+    {
+      "type": "heading",
+      "title": "权限与其他"
+    },
+    {
+      "type": "toggle",
+      "title": "保存地理位置信息",
+      "key": "general.location",
+      "default": "false",
+      "summary": "仅在相机前台获取位置。取得坐标后写入新拍摄的照片和视频。"
+    },
+    {
+      "type": "page",
+      "title": "其他设置"
+    },
+    {
+      "type": "heading",
+      "title": "相机 API"
+    },
+    {
+      "type": "note",
+      "title": "Camera2",
+      "summary": "拍照、取景和录像统一使用 Android Camera2。"
+    }
+  ],
+  "照片质量": [
+    {
+      "type": "radio",
+      "title": "高",
+      "key": "photo.quality",
+      "value": "高",
+      "default": "高"
+    },
+    {
+      "type": "radio",
+      "title": "标准",
+      "key": "photo.quality",
+      "value": "标准",
+      "default": "高"
+    },
+    {
+      "type": "radio",
+      "title": "低",
+      "key": "photo.quality",
+      "value": "低",
+      "default": "高"
+    }
+  ],
+  "拍照方式": [
+    {
+      "type": "toggle",
+      "title": "触屏拍照",
+      "key": "photo.touch",
+      "default": "false",
+      "summary": "点击预览区域拍照"
+    },
+    {
+      "type": "toggle",
+      "title": "悬浮快门键",
+      "key": "photo.floating",
+      "default": "false",
+      "summary": "在拍照模式向上拖出副快门，点击拍照或再次拖动位置。"
+    }
+  ],
+  "专业拍照显示": [
+    {
+      "type": "toggle",
+      "title": "曝光反馈",
+      "key": "pro.exposure",
+      "default": "false",
+      "summary": "专业模式预览标出高光（红色）和暗部（蓝色），成片不叠加提示。"
+    }
+  ],
+  "视频编码": [
+    {
+      "type": "radio",
+      "title": "H.264",
+      "key": "video.codec",
+      "value": "H.264",
+      "default": "H.264",
+      "summary": "兼容性好"
+    },
+    {
+      "type": "radio",
+      "title": "HEVC",
+      "key": "video.codec",
+      "value": "HEVC",
+      "default": "H.264",
+      "summary": "效率更高"
+    }
+  ],
+  "保留相机状态": [
+    {
+      "type": "toggle",
+      "title": "相机模式",
+      "key": "retain.mode",
+      "default": "false",
+      "summary": "开启后，每次打开相机保留上次在首屏使用的拍摄模式和前后置状态"
+    },
+    {
+      "type": "toggle",
+      "title": "滤镜",
+      "key": "retain.filter",
+      "default": "false",
+      "summary": "重新打开时恢复上次选择的专业拍照滤镜。"
+    },
+    {
+      "type": "toggle",
+      "title": "专业参数",
+      "key": "retain.pro",
+      "default": "true",
+      "summary": "重新打开时恢复上次的专业测光、白平衡、对焦、快门时间、ISO 与曝光补偿。"
+    }
+  ],
+  "参考线": [
+    {
+      "type": "radio",
+      "title": "无",
+      "key": "guide.style",
+      "value": "无",
+      "default": "无"
+    },
+    {
+      "type": "radio",
+      "title": "井字格",
+      "key": "guide.style",
+      "value": "井字格",
+      "default": "无"
+    },
+    {
+      "type": "radio",
+      "title": "黄金分割",
+      "key": "guide.style",
+      "value": "黄金分割",
+      "default": "无"
+    },
+    {
+      "type": "toggle",
+      "title": "中心标",
+      "key": "guide.center",
+      "default": "false",
+      "summary": ""
+    }
+  ],
+  "快门声音": [
+    {
+      "type": "radio",
+      "title": "胶片",
+      "key": "sound.style",
+      "value": "胶片",
+      "default": "质感"
+    },
+    {
+      "type": "radio",
+      "title": "文艺",
+      "key": "sound.style",
+      "value": "文艺",
+      "default": "质感"
+    },
+    {
+      "type": "radio",
+      "title": "质感",
+      "key": "sound.style",
+      "value": "质感",
+      "default": "质感"
+    },
+    {
+      "type": "radio",
+      "title": "元气",
+      "key": "sound.style",
+      "value": "元气",
+      "default": "质感"
+    }
+  ],
+  "功能布局": [
+    {
+      "type": "order",
+      "title": "长按拖动图标调整布局",
+      "key": "layout.modes",
+      "options": [
+        "专业",
+        "录像",
+        "拍照"
+      ]
+    }
+  ],
+  "界面配色": [
+    {
+      "type": "colors",
+      "title": "相机配色",
+      "key": "camera.accent",
+      "names": ["红色", "珊瑚橙", "琥珀黄", "草木绿", "天空蓝"],
+      "options": [
+        "#e4002b",
+        "#f87b61",
+        "#ffb400",
+        "#83bb69",
+        "#3482ff"
+      ]
+    },
+    {
+      "type": "colors",
+      "title": "设置配色",
+      "key": "settings.accent"
+    }
+  ],
+  "音量键功能": [
+    {
+      "type": "radio",
+      "title": "快门",
+      "key": "key.volume",
+      "value": "快门",
+      "default": "倒计时快门（2秒）"
+    },
+    {
+      "type": "radio",
+      "title": "倒计时快门（2秒）",
+      "key": "key.volume",
+      "value": "倒计时快门（2秒）",
+      "default": "倒计时快门（2秒）"
+    },
+    {
+      "type": "radio",
+      "title": "变焦",
+      "key": "key.volume",
+      "value": "变焦",
+      "default": "倒计时快门（2秒）"
+    },
+    {
+      "type": "radio",
+      "title": "音量",
+      "key": "key.volume",
+      "value": "音量",
+      "default": "倒计时快门（2秒）"
+    }
+  ],
+  "其他设置": [
+    {
+      "type": "app",
+      "title": "应用权限与管理",
+      "summary": "在系统应用信息中管理相机、麦克风和位置等权限。"
+    },
+    {
+      "type": "choice",
+      "title": "防止闪烁",
+      "key": "camera.antibanding",
+      "options": [
+        "关闭",
+        "50 Hz",
+        "60 Hz",
+        "自动"
+      ],
+      "default": "自动",
+      "summary": "按照灯光频率选择 50 Hz 或 60 Hz。手动曝光需自行调整快门。"
+    },
+    {
+      "type": "privacy",
+      "title": "本机隐私"
+    },
+    {
+      "type": "version",
+      "title": "版本信息"
+    },
+    {
+      "type": "credits",
+      "title": "致谢"
+    },
+    {
+      "type": "reset",
+      "title": "还原默认设置"
+    }
+  ],
+  "音频处理": [
+    {"type":"heading","title":"录音与预设"},
+    {"type":"toggle","title":"启用音频处理","key":"audio.fx.enabled","default":"false","summary":"预览和录制共用这条音效链。可通过取景器顶部菜单打开音效链。"},
+    {"type":"toggle","title":"显示录像响度表","key":"audio.meter","default":"true","summary":"录像预览和录制时显示音量与当前麦克风名称。"},
+    {"type":"heading","title":"处理模块"},
+    {"type":"page","title":"输入增益"},
+    {"type":"page","title":"参数均衡"},
+    {"type":"page","title":"降噪与噪声门"},
+    {"type":"page","title":"动态压缩"},
+    {"type":"page","title":"峰值限幅"}
+  ],
+  "输入增益": [
+    {"type":"number","title":"手动输入增益","key":"audio.fx.gain","default":"0","min":-36,"max":48,"unit":"dB"},
+    {"type":"toggle","title":"自动增益（AGC）","key":"audio.fx.agc","default":"false"},
+    {"type":"number","title":"压缩前增益","key":"audio.fx.postGain","default":"0","min":-36,"max":36,"unit":"dB"}
+  ],
+  "参数均衡": [
+    {"type":"toggle","title":"启用参数均衡","key":"audio.fx.eq","default":"false"},
+    {"type":"number","title":"均衡前增益","key":"audio.fx.preGain","default":"0","min":-36,"max":24,"unit":"dB"},
+    {"type":"page","title":"均衡频段 1"},
+    {"type":"page","title":"均衡频段 2"},
+    {"type":"page","title":"均衡频段 3"},
+    {"type":"page","title":"均衡频段 4"},
+    {"type":"page","title":"均衡频段 5"},
+    {"type":"page","title":"均衡频段 6"},
+    {"type":"page","title":"均衡频段 7"},
+    {"type":"page","title":"均衡频段 8"},
+    {"type":"page","title":"均衡频段 9"},
+    {"type":"page","title":"均衡频段 10"},
+    {"type":"page","title":"均衡频段 11"},
+    {"type":"page","title":"均衡频段 12"},
+    {"type":"page","title":"均衡频段 13"},
+    {"type":"page","title":"均衡频段 14"},
+    {"type":"page","title":"均衡频段 15"},
+    {"type":"page","title":"均衡频段 16"}
+  ],
+  "降噪与噪声门": [
+    {"type":"toggle","title":"启用频谱降噪","key":"audio.fx.denoise","default":"false"},
+    {"type":"choice","title":"降噪模式","key":"audio.fx.noiseMode","options":["通用","人声"],"default":"通用"},
+    {"type":"number","title":"降噪强度","key":"audio.fx.noiseStrength","default":"0.75","min":0,"max":1,"unit":""},
+    {"type":"toggle","title":"启用噪声门","key":"audio.fx.gate","default":"false"},
+    {"type":"number","title":"门限","key":"audio.fx.gateThreshold","default":"-48","min":-80,"max":-12,"unit":"dBFS"},
+    {"type":"number","title":"保持","key":"audio.fx.gateHold","default":"90","min":0,"max":500,"unit":"ms"},
+    {"type":"number","title":"释放","key":"audio.fx.gateRelease","default":"150","min":20,"max":1000,"unit":"ms"},
+    {"type":"number","title":"最大衰减","key":"audio.fx.gateRange","default":"36","min":0,"max":48,"unit":"dB"}
+  ],
+  "动态压缩": [
+    {"type":"toggle","title":"启用压缩器","key":"audio.fx.compressor","default":"false"},
+    {"type":"number","title":"阈值","key":"audio.fx.threshold","default":"-18","min":-60,"max":0,"unit":"dBFS"},
+    {"type":"number","title":"压缩比","key":"audio.fx.ratio","default":"4","min":1,"max":20,"unit":""},
+    {"type":"number","title":"软拐点","key":"audio.fx.knee","default":"6","min":0,"max":24,"unit":"dB"},
+    {"type":"number","title":"启动","key":"audio.fx.attack","default":"10","min":0.1,"max":200,"unit":"ms"},
+    {"type":"number","title":"释放","key":"audio.fx.release","default":"180","min":10,"max":2000,"unit":"ms"},
+    {"type":"number","title":"手动补偿","key":"audio.fx.makeup","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"toggle","title":"自动补偿","key":"audio.fx.autoMakeup","default":"false"}
+  ],
+  "峰值限幅": [
+    {"type":"toggle","title":"启用峰值限幅","key":"audio.fx.limiter","default":"false"},
+    {"type":"number","title":"上限","key":"audio.fx.ceiling","default":"-0.1","min":-24,"max":0,"unit":"dBFS"},
+    {"type":"number","title":"输入驱动","key":"audio.fx.limiterDrive","default":"0","min":-24,"max":36,"unit":"dB"},
+    {"type":"number","title":"启动","key":"audio.fx.limiterAttack","default":"275","min":0.1,"max":10000,"unit":"ms"},
+    {"type":"number","title":"释放","key":"audio.fx.limiterRelease","default":"400","min":10,"max":10000,"unit":"ms"},
+    {"type":"toggle","title":"启用前瞻","key":"audio.fx.lookahead","default":"true"},
+    {"type":"number","title":"前瞻时间","key":"audio.fx.lookaheadMs","default":"10","min":0.5,"max":20,"unit":"ms"}
+  ],
+  "均衡频段 1": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.1.enabled","default":"true"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.1.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.1.frequency","default":"80","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.1.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.1.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 2": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.2.enabled","default":"true"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.2.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.2.frequency","default":"250","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.2.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.2.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 3": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.3.enabled","default":"true"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.3.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.3.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.3.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.3.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 4": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.4.enabled","default":"true"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.4.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.4.frequency","default":"4000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.4.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.4.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 5": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.5.enabled","default":"true"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.5.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.5.frequency","default":"10000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.5.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.5.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 6": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.6.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.6.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.6.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.6.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.6.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 7": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.7.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.7.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.7.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.7.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.7.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 8": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.8.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.8.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.8.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.8.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.8.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 9": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.9.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.9.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.9.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.9.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.9.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 10": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.10.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.10.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.10.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.10.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.10.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 11": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.11.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.11.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.11.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.11.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.11.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 12": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.12.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.12.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.12.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.12.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.12.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 13": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.13.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.13.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.13.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.13.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.13.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 14": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.14.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.14.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.14.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.14.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.14.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 15": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.15.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.15.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.15.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.15.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.15.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ],
+  "均衡频段 16": [
+    {"type":"toggle","title":"启用此频段","key":"audio.fx.band.16.enabled","default":"false"},
+    {"type":"choice","title":"滤波器类型","key":"audio.fx.band.16.type","options":["PEAK","LOW SHELF","HIGH SHELF","HIGH PASS","LOW PASS","NOTCH"],"default":"PEAK"},
+    {"type":"number","title":"频率","key":"audio.fx.band.16.frequency","default":"1000","min":20,"max":20000,"unit":"Hz"},
+    {"type":"number","title":"增益","key":"audio.fx.band.16.gain","default":"0","min":-24,"max":24,"unit":"dB"},
+    {"type":"number","title":"Q 值","key":"audio.fx.band.16.q","default":"0.707","min":0.1,"max":20,"unit":""}
+  ]
+}

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Design tokens for line 06.
+
+  RULE: px first, dp second.  (See docs/06_M9_PREVIEW.md section 0.)
+  The reference package (work/ref/miui_thyme/) gives ABSOLUTE PIXELS measured on
+  thyme (1080x2340, density 440, 1dp = 2.75px). Those px values are the ground
+  truth. Convert to dp ONLY for the target device:
+
+      dp = target_px / (densityDpi / 160)
+
+  Never copy a dp value from another density. The m9 round did that once, and
+  the reference said "190px", someone wrote 72.4dp (correct for density 420),
+  and on thyme it rendered as 199px, i.e. 4.7% oversized. Correct value here is
+  190 / 2.75 = 69.1dp.
+
+  All values below carry the source px in a comment so the conversion is
+  auditable without reopening the reference package.
+-->
+<resources>
+    <!-- ===================================================== Shutter (86.7%) -->
+    <!-- ref: shutter_button 256x256 px touch area = 93.1dp -->
+    <dimen name="shutter_touch_diameter">93.1dp</dimen>
+    <!-- ref: visible ring 190px / inner circle 160px -->
+    <dimen name="shutter_diameter">69.1dp</dimen>
+    <dimen name="shutter_inner_diameter">58.2dp</dimen>
+    <dimen name="shutter_stroke">3dp</dimen>
+    <dimen name="shutter_stop_corner">3.27dp</dimen>
+    <!-- 86.7% of 2340 = 2028px centre; ring half-height is 95px, so the ring
+         top is 1933px, i.e. 317px above the screen bottom. The bottom stack
+         computes this from the reference, not from a hardcoded margin. -->
+    <dimen name="shutter_top_margin">0dp</dimen>
+    <!-- Gap between the mode row and the shutter: reference puts the mode bar
+         centre 212px (77.1dp) above the shutter centre. -->
+    <dimen name="mode_bar_top_margin">170.2dp</dimen>
+    <!-- Reference mode_select_layout (0,1734)-(1080,1899): centre y=1816.
+         With layout_height 165px the top edge is 1734px; the 90px window
+         offset is already folded into mode_bar_top_margin. -->
+    <!-- Bottom padding of the whole control stack: reference shutter centre is
+         2028px, ring bottom 2123px, so 217px (78.9dp) below the ring. -->
+    <dimen name="bottom_stack_bottom_pad">78.9dp</dimen>
+
+    <!-- ==================================================== Mode bar (77dp above shutter) -->
+    <!-- ref: mode_select_layout (0,1734)-(1080,1899), height 165px = 60dp -->
+    <dimen name="mode_bar_height">60dp</dimen>
+    <dimen name="mode_bar_width">392.7dp</dimen>
+    <!-- ref: mode_select_item 82x52 px = 29.8x18.9dp; text fits inside -->
+    <dimen name="mode_item_pitch">66.2dp</dimen>
+    <dimen name="mode_item_height">18.9dp</dimen>
+        <!--
+      Reference two-character item width is 74px on thyme; 06 measured 83px at
+      16sp, so the scale is 74/83 = 0.892 -> 14.3sp.
+      MEASURE BY WIDTH, NOT BY LINE HEIGHT: line height differs because of
+      antialiasing and the brightness threshold used to find glyph pixels, and
+      comparing rows gives the wrong answer in the wrong direction.
+    -->
+    <dimen name="mode_text_size">14.3sp</dimen>
+    <dimen name="mode_underline_height">0dp</dimen>
+    <dimen name="mode_underline_width">0dp</dimen>
+
+    <!-- ========================================================= Top bar -->
+    <!-- ref: top_config_menu (0,132)-(1080,297), height 165px = 60dp -->
+    <dimen name="top_bar_height">60dp</dimen>
+    <!--
+      WINDOW COORDINATE OFFSET: uiautomator reports SCREEN coordinates but the
+      activity window starts 90px lower (one status bar) even in immersive mode;
+      hiding the bar does not move the window origin. Every absolute topMargin
+      therefore has to be 90px (32.7dp) SMALLER than the reference y it targets.
+      This margin is 48dp - 32.7dp so the flash icon lands on the reference 214.
+    -->
+    <dimen name="top_bar_top_margin">15.3dp</dimen>
+    <!-- ref: flash / dynamic-photo icons 110x110 px = 40dp -->
+    <dimen name="top_bar_icon_size">40dp</dimen>
+    <!-- ref: icon centres at y=214 px, so 214-132 = 82px = 29.8dp from bar top;
+         with a 40dp icon that means 29.8 - 20 = 9.8dp top padding -->
+    <dimen name="top_bar_icon_top_pad">9.8dp</dimen>
+    <dimen name="top_bar_side_pad">12dp</dimen>
+    <dimen name="top_bar_center_y_margin">8.9dp</dimen>
+
+    <!-- ==================================================== Zoom capsule -->
+    <!-- ref: zoom_ratio_toggle_button (455,1569)-(624,1734) = 169x165 px -->
+    <dimen name="zoom_capsule_width">61.5dp</dimen>
+    <dimen name="zoom_capsule_height">60dp</dimen>
+    <dimen name="zoom_capsule_gap">8dp</dimen>
+    <!-- Reference zoom_ratio_toggle_button (455,1569)-(624,1734): centre y=1652px.
+         With a 165px-tall capsule the top edge is 1569px = 570.5dp. -->
+    <dimen name="zoom_capsule_top_margin">537.8dp</dimen>
+    <dimen name="zoom_text_size">15sp</dimen>
+
+    <!-- ======================================================== HUD timer -->
+    <dimen name="hud_height">44dp</dimen>
+    <dimen name="hud_margin_horizontal">16dp</dimen>
+    <dimen name="hud_margin_top">115dp</dimen>
+    <dimen name="hud_timer_size">19.6sp</dimen>
+
+    <!-- ====================================================== Bottom sheet -->
+    <!-- Reference drag_layout_children (0,1734)-(1080,2250) = 516px = 187.6dp.
+         Below this line the photo group shows pure black. -->
+    <dimen name="control_band_height">187.6dp</dimen>
+    <dimen name="mode_bar_abs_top">597.8dp</dimen>
+    <!-- Total row width: 4 x 182px pitch + 221px for the wide last slot = 949px = 345.1dp.
+         Fixed rather than WRAP_CONTENT: with WRAP_CONTENT the parent centred the
+         ROW, but each item was measured before layout so the row width came out
+         ~33px narrower than the sum of its slots and everything sat left. -->
+    <dimen name="mode_bar_total_width">345.1dp</dimen>
+    <!--
+      Recording-state layout, all from work/ref/miui_thyme/m_video_recording.png.
+
+      Timer: red dot centre (461,213), text baseline area y194..329, centred on
+      x=540 and LEVEL. hud_top_margin positions the 44dp band so its centre lands
+      on 223; the 90px window offset is folded in (see 06_M10_MODES.md 00.1).
+    -->
+    <dimen name="hud_top_margin">23.1dp</dimen>
+    <!-- Pulse mark: small ring beside the timer, asymmetric so rotation shows. -->
+        <dimen name="pulse_mark_size">32dp</dimen>
+    <!-- Negative offset = left of centre. The ring must not overlap the timer
+         text, which starts at x=510. Ring width 88px, so its centre has to sit
+         at most at 540 - (88/2) - 6 = 490, i.e. 50px left of centre = 18.2dp. -->
+    <dimen name="pulse_mark_left_offset">-18.2dp</dimen>
+    <dimen name="pulse_mark_top_margin">32.9dp</dimen>
+    <!--
+      Pause button. Reference: circle centre ~(112,2030) with the glyph bars
+      inside. 121px diameter = 44dp. Left edge = 112 - 60 = 52px = 18.9dp;
+      top edge = 2030 - 60 = 1970px, minus the 90px window offset = 1880px
+      = 683.6dp.
+    -->
+    <dimen name="pause_button_size">44dp</dimen>
+    <!--
+      Camera switch button, right side of the recording row.
+      Reference: white filled circle 93x93 with centre (929,1981).
+      Diameter 93px = 33.8dp; left = 929 - 46.5 = 882px = 320.7dp;
+      top = 1981 - 46.5 = 1934px, minus the 90px window origin = 1844px = 670.5dp.
+    -->
+    <dimen name="switch_button_size">44dp</dimen>
+    <dimen name="switch_button_left">333.09dp</dimen>
+    <dimen name="pause_button_left">22.5dp</dimen>
+    <dimen name="pause_button_top">683.3dp</dimen>
+    <dimen name="top_bar_right_slot">40dp</dimen>
+    
+    <!-- Measured residual: the row sat 34px left of the reference because the
+         bar has CENTER_HORIZONTAL gravity and its fixed width (949px) is 1px
+         narrower than the sum of the item slots, so the row is centred twice.
+         The offset is applied as an explicit start margin rather than by
+         re-deriving the width, which is what made this drift between builds. -->
+    <dimen name="mode_bar_x_offset">12.4dp</dimen>
+
+    <!-- Reference drag handle: 165x8 px centred at x=540, y=1626 -> 60x3dp,
+         top edge at 1626-4 = 1622px = 589.8dp, minus the 90px window offset = 557.1dp -->
+    <dimen name="drag_handle_width">22.2dp</dimen>
+    <dimen name="drag_handle_height">2.18dp</dimen>
+    <dimen name="drag_handle_corner">1.5dp</dimen>
+    <!-- ref photo: drag_layout_children (0,1734)-(1080,2250) = 516px = 22.1% -->
+    <dimen name="bottom_sheet_height">187.6dp</dimen>
+
+    <!-- ======================================================== EV slider -->
+    <dimen name="ev_width">34dp</dimen>
+    <dimen name="ev_height">170dp</dimen>
+    <dimen name="ev_margin_start">6dp</dimen>
+
+    <!-- ================================================ Small utilities -->
+    <dimen name="small_button_width">58dp</dimen>
+    <dimen name="small_button_text_size">11sp</dimen>
+    <dimen name="small_button_gap">6dp</dimen>
+
+    <!-- ================================================ Preview geometry -->
+    <!--
+      Fraction of SCREEN HEIGHT occupied by the preview, per mode group.
+
+      Photo: ref v6_frame_layout (0,294)-(1080,1734)
+        => 1440px of 2340 = 61.5%
+      Video / pro: ref v6_frame_layout (0,297)-(1080,2217)
+        => 1920px of 2340 = 82.1%  (full-bleed, controls float on top)
+
+      These are the numbers; the m9 guess of "60% / 100%" came from a different
+      device and was wrong by 1.5% and 17.9% respectively.
+    -->
+    <item name="preview_fraction_photo" format="float" type="dimen">0.615</item>
+    <item name="preview_fraction_video" format="float" type="dimen">0.821</item>
+    <!--
+      Bottom row: shutter / thumbnail / flip button share ONE centre line.
+      Reference: thyme 1080x2340, shutter centre (539,2027),
+      thumbnail (72,1979)-(171,2078) centre (122,2028),
+      flip (916,1968)-(1037,2089) centre (976,2028).
+      All three sit on y=2027; they are absolutely positioned so the row
+      cannot drift when the mode changes.
+    -->
+    <dimen name="shutter_row_center_y">2027px</dimen>
+    <dimen name="thumb_size">36dp</dimen>
+    <dimen name="thumb_left">26.18dp</dimen>
+    <!--
+      Drag handle sits BELOW the zoom capsule: reference y=1751..1756,
+      width 165px, centre x=540. Derived from the capsule's bottom edge so the
+      two can never drift apart.
+    -->
+    <dimen name="drag_handle_below_capsule_gap">5.8dp</dimen>
+    <!--
+      Still-capture-during-recording. Reference: white disc 93x93 centred
+      (975,2027), inside a translucent ring. Box 44dp (121px) so the ring has
+      room; left = 975 - 60.5 = 914.5px = 332.5dp.
+    -->
+    <dimen name="snap_button_size">44dp</dimen>
+    <dimen name="snap_button_left">332.5dp</dimen>
+    <!-- Keep the gesture target independent of the artwork. -->
+    <dimen name="idle_chevron_width">53.1dp</dimen>
+    <dimen name="idle_chevron_height">48dp</dimen>
+    <dimen name="top_bar_icon_top">24dp</dimen>
+    <dimen name="res_label_right_margin">10.18dp</dimen>
+    <dimen name="idle_chevron_visual_width">31.5dp</dimen>
+    <dimen name="idle_chevron_visual_height">21.5dp</dimen>
+    <!-- Fallback before the usable toolbar width is measured. -->
+    <dimen name="flash_glyph">24dp</dimen>
+    <dimen name="camera_action_glyph">19dp</dimen>
+    <dimen name="pro_row_glyph">16dp</dimen>
+    <dimen name="camera_filter_plate">32dp</dimen>
+
+    <!--
+      Recording-state left key (pause).
+
+      Icon 32 dp as specified this round. The container is a circle of 121 px =
+      44 dp, matching the reference diameter, and the icon is centred inside it.
+      The 32 dp icon inside a 44 dp circle is what the reference shows: the bars
+      do not touch the rim.
+    -->
+    <dimen name="pause_icon_size">32dp</dimen>
+    <dimen name="pause_container_size">44dp</dimen>
+</resources>

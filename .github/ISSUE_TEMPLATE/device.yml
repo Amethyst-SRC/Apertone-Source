@@ -1,0 +1,42 @@
+name: Device compatibility / 设备兼容性
+description: Report camera, USB audio, monitoring or sync behavior with a reproducible setup.
+title: "[Device] "
+body:
+  - type: markdown
+    attributes:
+      value: Remove private paths, identifiers, coordinates and media. 请勿上传完整诊断包或私人媒体。
+  - type: input
+    id: version
+    attributes:
+      label: App version and variant / 版本与变体
+      placeholder: 1.0.1 AUX
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Manufacturer, model, Android and ROM version / 机型及系统
+    validations:
+      required: true
+  - type: textarea
+    id: camera
+    attributes:
+      label: Camera2 hardware level, lens, format, fps and codec / 相机能力与规格
+      description: Give the selected lens and actual format if known.
+  - type: textarea
+    id: audio
+    attributes:
+      label: USB interface or other audio input / 声卡及音频输入
+      description: Include model, adapter, input shown, sample rate, bit depth and channels. 请注明采样率、位深及声道数。
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps, expected and actual result / 复现步骤、预期和实际表现
+      description: Mention frequency, recording duration, pause or disconnection if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted diagnostic excerpt / 脱敏片段
+      render: text

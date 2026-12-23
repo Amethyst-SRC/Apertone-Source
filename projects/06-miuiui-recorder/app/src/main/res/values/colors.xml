@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Accent colours.
+
+  The reference is work/ref/miui_thyme/ (MIUI camera on the same thyme), which
+  uses Leica red for the selected state: both the selected mode label and the
+  selected zoom stop are red text, with no dot and no underline. Marble
+  (Redmi, 5.3) uses a yellow dot instead. Do not mix the two.
+
+  All values below were sampled from m_photo.png, not guessed.
+-->
+<resources>
+    <color name="launcher_surface">#FF111111</color>
+    <!--
+      Leica red. Measured: mean sRGB #D31A1A (211, 26, 26), taken from the
+      selected mode label in m_photo.png (1040 red pixels inside the item box).
+    -->
+    <color name="accent_leica_red">#D31A1A</color>
+
+    <!-- Legacy accent, kept because the diagnostics overlay uses it for its
+         title. Not a UI accent. -->
+    <color name="accent_yellow">#FFB300</color>
+
+    <!-- Shutter -->
+    <color name="shutter_ring">#FFFFFFFF</color>
+    <color name="shutter_idle_fill">#FFFFFFFF</color>
+    <color name="shutter_record_fill">#FFE4002B</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#CCFFFFFF</color>
+
+    <!-- Scrim behind the control band -->
+    <color name="scrim_top">#00000000</color>
+    <color name="scrim_mid">#99000000</color>
+    <color name="scrim_bottom">#E6000000</color>
+
+    <!-- Viewfinder background (referenced by styles.xml) -->
+    <color name="bg_viewfinder">#FF000000</color>
+</resources>

@@ -1,0 +1,10 @@
+rootProject.name = 'miuiui-recorder'
+
+include ':app'
+include ':uac-core'
+project(':uac-core').projectDir = file('../../uac-core')
+
+
+include ':nb-uac'
+
+include ':nb-dsp'

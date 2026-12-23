@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Audio Class 1 and 2 AudioStreaming interfaces. -->
+    <usb-device class="1" subclass="2" protocol="0" />
+    <usb-device class="1" subclass="2" protocol="32" />
+</resources>

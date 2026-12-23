@@ -1,0 +1,18 @@
+// 06 线顶层构建脚本。版本与仓库根保持严格一致（见 scripts/env.ps1 的 VersionInfo）：
+//   Gradle 8.13 / AGP 8.13.2 / JDK 17 / compileSdk 36 / build-tools 36.0.0 / NDK 27.2.12479018
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.13.2'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}

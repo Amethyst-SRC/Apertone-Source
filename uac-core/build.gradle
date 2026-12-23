@@ -1,0 +1,61 @@
+// uac-core —— USB Audio Class 直读内核（与宿主 App / 相机 App 解耦）
+//
+// 设计目标（见 projects/04-uac-bridge/docs/13_MULTIDEVICE_UAC_ARCHITECTURE.md）：
+//   * 只依赖标准接口：UsbManager / UsbDeviceConnection / 自解析 UAC1+UAC2 描述符 / libusb usbfs
+//   * 不含任何 VID/PID 表、Build.MODEL、ROM 版本分支
+//   * 对外只暴露 io.uac.core.UacSession（open/start/read/stop + 状态回调）
+//
+// 复用方：app（Open Camera mod，AD-1）、hook 模块（AD-2）、sidecar（AD-3）。
+apply plugin: 'com.android.library'
+
+android {
+    // 与 app 保持一致：compileSdk 36 / build-tools 36.0.0 / NDK r27c（见 scripts\build.ps1）
+    compileSdk = 36
+    buildToolsVersion '36.0.0'
+    ndkVersion '27.2.12479018'
+    compileOptions.encoding = 'UTF-8'
+    namespace 'io.uac.core'
+
+    defaultConfig {
+        minSdkVersion 23
+        // x86 模拟器没有真实 UAC 设备；libusb 走 usbfs 后端也只对真机有意义
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a'
+        }
+        externalNativeBuild {
+            ndkBuild {
+                arguments 'APP_PLATFORM=android-23'
+            }
+        }
+    }
+
+    // --------------------------------------------------------------
+    // native：libusb(linux_usbfs) + usb_audio.cpp → libusbaudio.so
+    // 与 app 侧原先的构建完全一致，只是换了模块归属（路径深度不变，
+    // 所以 Android.mk 里的 ../../../../third_party 依然指向仓库根）
+    // --------------------------------------------------------------
+    externalNativeBuild {
+        ndkBuild {
+            path file('src/main/cpp/Android.mk')
+        }
+    }
+
+    buildFeatures {
+        buildConfig false
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencies {
+    // 无第三方依赖：只用 android.* 与 java.*
+}

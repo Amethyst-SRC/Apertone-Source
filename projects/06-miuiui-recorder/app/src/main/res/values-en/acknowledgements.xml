@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ack_title">Acknowledgements</string>
+    <string name="ack_back">Back</string>
+    <string name="ack_author">Project author</string>
+    <string name="ack_role">Creator and maintainer of %1$s and developer of the Audio_Drive and OPEN_AC USB audio capture core (uac-core).</string>
+    <string name="ack_source">Source code and adaptations</string>
+    <string name="ack_nb_by">Original author · wanan522z (晚安)</string>
+    <string name="ack_nb">Parts of the nb-uac recording path and nb-dsp audio effects come from NB Recorder. We thank the author for advancing professional audio recording on Android.</string>
+    <string name="ack_pending">Redistribution rights remain unconfirmed. We found no explicit grant for the source version used here.</string>
+    <string name="ack_fsr">Light sharpening at 60 fps adapts the RCAS algorithm to enhance luminance detail in the viewfinder and recorded video.</string>
+    <string name="ack_design">Design inspiration</string>
+    <string name="ack_xiaomi">Xiaomi Camera and the design language of Xiaomi HyperOS inspired parts of the interface and its interactions.</string>
+    <string name="ack_independent">This is an independent project with no official affiliation with Xiaomi. No authorization or endorsement by Xiaomi is implied.</string>
+    <string name="ack_libraries">Libraries and typefaces</string>
+    <string name="ack_zxing_by">ZXing authors and contributors</string>
+    <string name="ack_zxing">This barcode library decodes QR codes locally from the camera preview.</string>
+    <string name="ack_usb_by">libusb contributors</string>
+    <string name="ack_usb">Parts of this USB access library are built into the native uac-core library to communicate with USB audio devices.</string>
+    <string name="ack_font">This typeface is used for zoom values in the viewfinder and for Latin letters and digits in video watermarks.</string>
+    <string name="ack_references">Feature and algorithm references</string>
+    <string name="ack_open">The audio source setting in this camera app informed the built-in microphone options. This is a feature reference only.</string>
+    <string name="ack_eq">The parametric equalizer uses the biquad filter coefficient formulas in this publication.</string>
+    <string name="ack_meter">The loudness meter uses K-weighting based on this recommendation for measuring programme loudness.</string>
+    <string name="ack_visit">Open %1$s in an external app</string>
+    <string name="ack_read">Read the %2$s license for %1$s</string>
+    <string name="ack_unavailable">Could not open the link. Check your browser settings.</string>
+    <string name="ack_license_error">Could not read the local license file.</string>
+    <string name="ack_license">License text</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Circular container behind the pause icon.
+
+  A <shape android:shape="oval">, so the container is a circle by construction
+  rather than by a corner radius that happens to equal half the side. The user
+  asked for "shape 圆形" and the acceptance criterion is w == h and
+  cornerRadius == radius; an oval satisfies both vacuously.
+
+  8% white fill: the reference shows a faint ring, not a solid disc.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#14FFFFFF" />
+    <stroke
+        android:width="1.5dp"
+        android:color="#40FFFFFF" />
+</shape>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name_full">Apertone</string>
+
+    <!-- 前台服务通知 -->
+    <string name="notif_channel_recording">录像</string>
+    <string name="notif_recording_title">相机使用中</string>
+    <string name="notif_recording_text">取景和拍摄服务正在运行</string>
+    <string name="notif_stop">停止</string>
+
+    <!-- 权限 -->
+    <string name="perm_needed">需要相机与麦克风权限才能录像</string>
+    <string name="perm_denied">权限被拒绝，功能不可用</string>
+    <string name="usb_perm_title">USB 音频设备</string>
+    <string name="usb_perm_granted">已授权，重新开始录像即可直采</string>
+    <string name="usb_perm_denied">未授权，本次将使用系统麦克风</string>
+    <string-array name="mode_items">
+        <item>专业</item>
+        <item>录像</item>
+        <item>拍照</item>
+    </string-array>
+    <!-- Indices of the implemented modes, kept next to the labels so they cannot
+         drift out of sync. -->
+    <integer name="mode_index_pro">0</integer>
+    <integer name="mode_index_photo">2</integer>
+    <integer name="mode_index_record">1</integer>
+</resources>

@@ -1,0 +1,45 @@
+name: Android checks
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: projects/06-miuiui-recorder
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Select JDK 17 and verify Gradle bootstrap
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+          echo "$JAVA_HOME_17_X64/bin" >> "$GITHUB_PATH"
+          echo "81a82aaea5abcc8ff68b3dfcb58b3c3c429378efd98e7433460610fecd7ae45f  gradle/wrapper/gradle-wrapper.jar" | sha256sum -c -
+      - name: Prepare SDK and native tools
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;36.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
+      - name: Build both variants and inspect lint
+        run: |
+          ./gradlew --no-daemon --max-workers=2 :app:assembleStandardDebug :app:assembleAuxDebug :app:testStandardDebugUnitTest :app:testAuxDebugUnitTest :app:lintStandardDebug :app:lintAuxDebug
+          python3 - <<'PY'
+          from xml.etree import ElementTree as ET
+          for name in ("standardDebug", "auxDebug"):
+              issues = ET.parse(f"app/build/reports/lint-results-{name}.xml").findall("issue")
+              print(name, len(issues), "findings")
+              if any(item.get("severity") in ("Fatal", "Error") for item in issues):
+                  raise SystemExit(1)
+          PY
+      - name: Run host checks
+        run: |
+          pwsh -NoProfile -File scripts/06-audio-tests.ps1
+          pwsh -NoProfile -File scripts/06-focus-tests.ps1
+          pwsh -NoProfile -File scripts/06-qr-tests.ps1

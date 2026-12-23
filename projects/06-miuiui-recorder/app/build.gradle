@@ -1,0 +1,108 @@
+// 06 line app module: MIUI-look hand-drawn UI + fully own engine (public APIs only).
+//
+// Pinned to match the repo root:
+//   compileSdk 36 / targetSdk 36 / minSdk 23 / build-tools 36.0.0 / NDK 27.2.12479018
+//
+// Build USB audio and NB Recorder locally. QR decoding uses ZXing Core.
+//
+// NOTE: comments here are pure ASCII on purpose. Earlier revisions of this file
+// were corrupted by a PowerShell read/write round trip: multi-line comments got
+// flattened onto one line and swallowed the statements that followed them
+// (including `apply plugin` itself), which produced baffling Gradle errors.
+apply plugin: 'com.android.application'
+
+android {
+    compileSdk = 36
+    buildToolsVersion '36.0.0'
+    ndkVersion '27.2.12479018'
+    compileOptions.encoding = 'UTF-8'
+    namespace 'com.miuicam.recorder'
+
+    defaultConfig {
+        applicationId "com.miuicam.recorder"
+        minSdkVersion 23
+        targetSdkVersion 36
+        versionCode 170
+        versionName "1.0.1"
+        // Only the ABIs we can actually serve: libusbaudio.so (libusb usbfs backend)
+        // is meaningless on x86 emulators.
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a'
+        }
+    }
+
+    flavorDimensions 'distribution'
+    productFlavors {
+        standard {
+            dimension 'distribution'
+            resValue 'string', 'app_name', 'Apertone'
+        }
+        aux {
+            dimension 'distribution'
+            applicationId 'com.google.android.GoogleCameraEng'
+            resValue 'string', 'app_name', 'Apertone AUX'
+        }
+    }
+    // AUX is a Windows reserved device name. Keep all source files in main.
+    sourceSets.aux.setRoot('src/recorderAux')
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+            debuggable true
+        }
+        release {
+            minifyEnabled false
+            // Debug signing for now; release reuses it to avoid an extra keystore.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    packaging {
+        jniLibs {
+            // Do not compress .so: the usbfs direct-read path benefits from mmap
+            // and it saves one decompress pass at load time.
+            useLegacyPackaging = false
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+}
+
+// Stable releases use the semantic version above. A test build keeps its
+// monotonically increasing Android version code and advertises m<code>.
+def testRelease = providers.gradleProperty("apertoneTestBuild").map {
+    if (it != "true" && it != "false") throw new GradleException("apertoneTestBuild must be true or false")
+    it == "true"
+}.getOrElse(false)
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        if (variant.buildType == "debug" || testRelease) {
+            variant.outputs.each { output ->
+                output.versionName.set(output.versionCode.map { code -> "m$code" })
+            }
+        }
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencies {
+    // USB Audio Class direct-read core (libusbaudio.so + io.uac.core.*).
+    // Read-only include: this line does not modify uac-core.
+    implementation project(':uac-core')
+    implementation project(':nb-uac')
+    implementation project(':nb-dsp')
+    implementation 'com.google.zxing:core:3.5.3'
+}

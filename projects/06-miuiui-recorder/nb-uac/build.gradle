@@ -1,0 +1,23 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.nbrecorder.uac'
+    compileSdk 36
+    ndkVersion '27.2.12479018'
+
+    defaultConfig {
+        minSdk 23
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'UTF-8'
+    }
+    externalNativeBuild {
+        cmake {
+            path 'src/main/cpp/CMakeLists.txt'
+            version providers.gradleProperty('nbRecorderCmakeVersion').getOrElse('3.22.1')
+        }
+    }
+}

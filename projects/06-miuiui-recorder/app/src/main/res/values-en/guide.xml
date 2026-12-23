@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_title">User guide</string>
+    <string name="guide_hint">Search the guide</string>
+    <string name="guide_clear">Clear</string>
+    <string name="guide_empty">No matches. Try watermark, silent or LUT.</string>
+    <string-array name="guide_camera">
+        <item>Shooting and focus</item>
+        <item>Modes, zoom, focus lock and photo controls</item>
+        <item>Switch modes</item>
+        <item>Tap or swipe the bottom mode strip. In Pro (专业), tap the icon to the right of the shutter to switch between photos and video.</item>
+        <item>Zoom in small steps</item>
+        <item>Tap a zoom value to jump to a focal length. Hold the zoom strip to open the dial and drag to fine-tune. You can also pinch the viewfinder.</item>
+        <item>Tap to focus, hold to lock</item>
+        <item>Tap to focus or change subjects. Photo resumes continuous focus after a short delay. Video holds focus with auto exposure. Hold for a focus and exposure lock. Tap again to release and refocus.</item>
+        <item>Exposure and manual focus</item>
+        <item>Drag the focus box or the sun beside it to adjust exposure. In Pro, switch manual F back to A for touch focus. Check the on-screen message if the lens cannot lock exposure.</item>
+        <item>Frame a photo</item>
+        <item>Tap the format at the top to choose a ratio and size. Full screen crops the image. For landscape photos, turn the phone and let it settle before shooting. Adjust quality in 拍照 → 照片质量.</item>
+        <item>Timer, shutter and grid</item>
+        <item>Tap 倒计时 in the top menu to cycle through 3, 5, 10 seconds and off. Enable touch or floating shutter in 拍照 → 拍照方式. Choose a grid in 通用 → 参考线.</item>
+        <item>Scan a QR code</item>
+        <item>Enable 拍照 → 扫描二维码 and point the rear camera at the code in Photo mode. Tap the QR icon beside the zoom strip to inspect, copy or open the result.</item>
+    </string-array>
+    <string-array name="guide_pro">
+        <item>Pro controls and tone</item>
+        <item>Exposure, color, manual focus and presets</item>
+        <item>Shutter, ISO and EV</item>
+        <item>Tap a control and drag its scale. Use a shorter shutter time (S) to freeze motion. Raise ISO if needed. With both set manually, adjust brightness with S or ISO. Tap A for auto or 0 to reset EV.</item>
+        <item>White balance and focus</item>
+        <item>Adjust WB to correct a color cast. For close-ups, tap F and move the scale while watching fine details. If the next scene looks blurry, return F to A and tap your subject.</item>
+        <item>Red or blue areas</item>
+        <item>Exposure feedback in 拍照 → 专业拍照显示 marks highlights in red and shadows in blue. Use it to set exposure. These colors stay out of the photo.</item>
+        <item>Save or share settings</item>
+        <item>Expand the Pro preset strip and tap 保存 to save. Open 管理 to apply, rename or delete saved presets. Scroll the strip to 导入 or 导出 for file transfer. Import LUT files separately.</item>
+        <item>Choose a tone</item>
+        <item>Open 影调 in the top menu. Natural keeps the original look, Classic uses a fixed style and Smart adapts to the scene. Try highlight softening for bright areas. With direct video output, set the tone before the next take.</item>
+    </string-array>
+    <string-array name="guide_lut">
+        <item>Filters and custom LUTs</item>
+        <item>Batch import, intensity, comparison and management</item>
+        <item>Use a LUT</item>
+        <item>Tap the filter icon at the bottom right in Pro. Swipe and tap a card. Pro photos and videos share the selection. Regular modes do not apply custom LUTs. Choose before recording, as switching is locked while recording or paused.</item>
+        <item>Import one or many files</item>
+        <item>Open 我的 LUT → 导入 → 选择文件. For one file, rename it and tap 添加并试用. For a batch, long-press the first .cube file in the picker, select the others, confirm and tap 开始导入.</item>
+        <item>Check a partial import</item>
+        <item>The library holds 64 custom LUTs. Batch import skips duplicate content and numbers different files with the same name. Check the results for details. Stopping keeps completed imports and the current look.</item>
+        <item>Compatible .cube files</item>
+        <item>Use a 3D SDR RGB LUT up to 12 MiB with values from 0 to 1. Grid sizes 16, 17, 32 and 33 are supported. Sizes 64 and 65 depend on the device. Try 33 for compatibility. There is no 1D LUT support or automatic Log conversion.</item>
+        <item>Compare with the original</item>
+        <item>Drag the intensity slider and release to remember the value per filter. At 0% the LUT is bypassed. Hold the lower-left comparison button to see the preview without the LUT. With the panel open, the button sits above its left edge.</item>
+        <item>Remove or back up LUTs</item>
+        <item>In 我的 LUT → 管理, tap 多选 or hold a row. Select all or individual items. Removal only affects app copies. Removing the active filter restores the original look. Keep your source files, as Standard and AUX have separate libraries.</item>
+    </string-array>
+    <string-array name="guide_video">
+        <item>Video and saving</item>
+        <item>Aspect ratio, frame rate, sharpening and codecs</item>
+        <item>Choose a video format</item>
+        <item>Before recording, tap the current format at the top. Choose an aspect ratio, resolution and frame rate. If 60 fps is unavailable, try another rear lens or a lower resolution. Try 30 fps in low light.</item>
+        <item>Detail at 60 fps</item>
+        <item>In 录像 → 60 帧细节处理, Natural balances smoothing and detail. Light sharpening adds edge contrast. Off disables this processing. It affects preview and recorded video only when 60 fps is selected.</item>
+        <item>Tone curve</item>
+        <item>Choose system default, Rec.709, Log or Flat in 录像 → 录像色调曲线. Support varies by lens. If video looks washed out, try the system default before checking tone and LUT settings.</item>
+        <item>Orientation, pause and dimming</item>
+        <item>Turn the phone before starting. Orientation stays fixed for the take. Tap 暂停 to pause and 继续 to resume. Tap a dimmed screen to wake the display, or disable 通用 → 录制省电显示.</item>
+        <item>Missing video after stopping</item>
+        <item>Audio processing and muxing can take time. Wait for the save message before tapping the lower-left thumbnail. If saving fails, check free space and 通用 → 其他设置 → 应用权限与管理.</item>
+        <item>Playback after sharing</item>
+        <item>If the receiving device cannot play HEVC, choose H.264 in 录像 → 视频编码 and record a new test. For silent video, see Microphones and USB audio.</item>
+    </string-array>
+    <string-array name="guide_stamp">
+        <item>Photo and video watermarks</item>
+        <item>Custom text, phone model, date, time, coordinates and accent bars</item>
+        <item>Enable each watermark</item>
+        <item>Open 拍照 → 拍照水印 for photos or 录像 → 录像水印 for video and turn on 启用水印. The two styles and switches are independent. Samples remain available when off. The viewfinder stays clear.</item>
+        <item>Stamp a photo</item>
+        <item>Enter custom text or leave it blank. Choose phone model, date, time and location independently. Android may report a model code. Regular and Pro photos use the information available at shutter time.</item>
+        <item>Missing coordinates</item>
+        <item>Location shows latitude and longitude. Enable 通用 → 保存地理位置信息 and grant location access. Without a recent fix, coordinates are omitted. Settings show sample values only. Removing metadata does not erase visible coordinates.</item>
+        <item>Technical or custom text</item>
+        <item>Technical mode lets you show video and audio details separately. Leave the title blank to remove its row. In Custom mode, enter a title or subtitle and save frequent combinations as presets.</item>
+        <item>Why is the accent color disabled?</item>
+        <item>Select the lower left or right, then tap 标识色 to pick a color. The side bar is red by default. Text stays white. Centered layouts hide the bar and retain your choice.</item>
+        <item>Why is the viewfinder clear?</item>
+        <item>Video watermarks appear in the settings preview and saved video. Adjust opacity and size in the preview. If the saved video has no mark, check the switch and make sure at least one line has content.</item>
+    </string-array>
+    <string-array name="guide_mic">
+        <item>Microphones and USB audio</item>
+        <item>Input selection, UAC formats and silent playback</item>
+        <item>Choose an input</item>
+        <item>In 录像 → 录音设备, choose the phone, USB UAC or a Bluetooth microphone. Auto uses the UAC switch to decide whether to try direct capture. System default lets Android choose the input. Bluetooth requires microphone support.</item>
+        <item>Prefer unprocessed audio</item>
+        <item>Choose 手机麦克风, then open 录像 → 内置麦克风音源. 系统默认 uses regular recording. 优先原声 requests less system processing where supported. The app effects chain has its own switch.</item>
+        <item>Check USB capture</item>
+        <item>Connect the mic and allow USB access. Choose USB UAC or use Auto with USB 音频直采（UAC） enabled. Look for UAC- followed by the device name on the video meter. Disconnection may cause a brief gap during fallback to system recording.</item>
+        <item>Unavailable audio formats</item>
+        <item>Tap the USB microphone row in 录像 to inspect advertised formats. Set bit depth, sample rate and channels to Auto, then change one at a time. Test a short clip to check that the combination works.</item>
+        <item>Meters move but playback is silent</item>
+        <item>Check whether the save message reported a missing audio track. For high-resolution PCM, try a player with ipcm support. For wider compatibility, test a new recording at 16 bit and 48 kHz if supported.</item>
+    </string-array>
+    <string-array name="guide_effects">
+        <item>Audio effects and monitoring</item>
+        <item>Headphones, gain, EQ, dynamics and presets</item>
+        <item>Monitor through headphones</item>
+        <item>Connect headphones, select 耳返输出设备 in 录像 and enable 实时耳返. Try wired headphones if Bluetooth lags. To restore the meters, enable 录像 → 音频处理 → 显示录像响度表.</item>
+        <item>Muffled, distorted or uneven sound</item>
+        <item>Open 录像 → 音频处理 or the 音效链 panel from the video menu. Record a comparison with effects off. Check the mic and distance, then enable one effect at a time. Avoid large boosts at several stages.</item>
+        <item>EQ, noise reduction and gain</item>
+        <item>Use the parametric EQ to shape individual frequencies. Heavy noise reduction can remove detail. Check the post-effect meter and use 后级增益 to set the level feeding the compressor.</item>
+        <item>Compressor and limiter</item>
+        <item>Compression narrows the difference between loud and quiet passages. Limiting controls peaks. If loud input already clips, reduce the input gain or move the mic farther away. Limiting cannot repair earlier clipping.</item>
+        <item>Keep an effects preset</item>
+        <item>Tap 保存 to name the current settings. In 管理, tap a preset to apply it. You can rename or delete your own entries. Check before overwriting. Audio, Pro and LUT presets are separate.</item>
+    </string-array>
+    <string-array name="guide_settings">
+        <item>Interface and preferences</item>
+        <item>Colors, startup behavior, permissions and diagnostics</item>
+        <item>Pick separate colors</item>
+        <item>In 通用 → 界面配色, choose colors for the viewfinder and settings. Tap 自定义 and finish with 完成. The tone panel uses the camera color directly. Choose a lighter shade for better contrast. Photo and video accent bars have separate colors.</item>
+        <item>Restore the last setup</item>
+        <item>In 通用 → 保留相机状态, choose whether to remember mode, filter and Pro controls. Turning filter memory off starts the next session with the original look while keeping imported LUTs and their strengths.</item>
+        <item>Reorder modes and set volume keys</item>
+        <item>Hold and drag icons in 通用 → 功能布局 to reorder modes. In 通用 → 音量键功能, choose shutter, a two-second timer, zoom or volume.</item>
+        <item>Permissions and location</item>
+        <item>Review camera and microphone access in 通用 → 其他设置 → 应用权限与管理. To tag new captures, enable 通用 → 保存地理位置信息 and grant location access. Check location metadata before sharing.</item>
+        <item>Diagnostics, version and credits</item>
+        <item>Check 通用 → 设备兼容性诊断 for compatibility details. You can also hold the format or recording timer at the top of the viewfinder for diagnostics. When reporting an issue, include the lens, format and audio input. Open 通用 → 其他设置 for version information and Acknowledgements, including offline licenses.</item>
+    </string-array>
+</resources>

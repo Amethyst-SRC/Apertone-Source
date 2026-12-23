@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ack_title">致谢</string>
+    <string name="ack_back">返回</string>
+    <string name="ack_author">项目作者</string>
+    <string name="ack_role">%1$s 项目发起者及维护者。开发了 Audio_Drive 和 OPEN_AC 的 UAC 直采核心（uac-core）。</string>
+    <string name="ack_source">技术来源</string>
+    <string name="ack_nb_by">原作者 · wanan522z（晚安）</string>
+    <string name="ack_nb">录像直采模块 nb-uac 的部分实现和音频处理模块 nb-dsp 的部分代码源自 NB Recorder。感谢晚安在 Android 专业音频采集领域的开发与贡献。</string>
+    <string name="ack_pending">所用版本未见明确的源码再分发许可，授权情况待确认。</string>
+    <string name="ack_fsr">60 帧录像的「轻度锐化」改写自 RCAS 算法，用于增强取景和成片中的亮度细节。</string>
+    <string name="ack_design">设计灵感</string>
+    <string name="ack_xiaomi">部分界面与交互设计受到小米相机及 Xiaomi HyperOS 设计语言的启发。</string>
+    <string name="ack_independent">本项目独立开发，与小米没有官方关联，也不代表获得小米官方授权或背书。</string>
+    <string name="ack_libraries">第三方库与字体</string>
+    <string name="ack_zxing_by">ZXing 作者与贡献者</string>
+    <string name="ack_zxing">使用条码识别库在本机解码取景画面中的二维码。</string>
+    <string name="ack_usb_by">libusb 项目贡献者</string>
+    <string name="ack_usb">USB 设备访问库。部分源码编入 uac-core 的原生库，用于与 USB 音频设备通信。</string>
+    <string name="ack_font">取景界面的变焦数字和录像水印中的英文字母与数字使用了这款字体。</string>
+    <string name="ack_references">功能与算法参考</string>
+    <string name="ack_open">内置麦克风音源选项参考了这款相机应用的音频源设置。仅作功能参考。</string>
+    <string name="ack_eq">音效链的参数均衡器使用文中给出的双二阶滤波器系数公式。</string>
+    <string name="ack_meter">响度表的 K 加权滤波参考了这项响度测量建议书。</string>
+    <string name="ack_visit">访问 %1$s（外部链接）</string>
+    <string name="ack_read">阅读 %1$s 的 %2$s 许可原文</string>
+    <string name="ack_unavailable">无法打开链接，请检查浏览器设置。</string>
+    <string name="ack_license_error">无法读取本地许可文件。</string>
+    <string name="ack_license">许可原文</string>
+</resources>

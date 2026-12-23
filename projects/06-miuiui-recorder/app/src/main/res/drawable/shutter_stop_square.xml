@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Red rounded square drawn while recording, i.e. the STOP affordance.
+
+  Reference size 54x54 px with a 9 px corner. 9 px / 2.75 = 3.27 dp, declared
+  in dimens as shutter_stop_corner so the two files cannot drift apart.
+
+  Kept as a <shape> rather than a hand-written Path: the corner radius is then
+  the platform's arc math, not mine. This file is referenced by
+  ShutterButton.STOP_SHAPE below.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FF0000" />
+    <corners android:radius="@dimen/shutter_stop_corner" />
+</shape>

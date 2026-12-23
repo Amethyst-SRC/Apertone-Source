@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/pro_row_glyph"
+    android:height="@dimen/pro_row_glyph"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Circle center (12,13.35), radius 8.65. At (12,4.7) the tangent points right.
+         Extend the shaft along it. Both wing tips are 2.7 units from the tangent
+         on the perpendicular through that same point. -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20.304,10.928 A8.65,8.65 0,1 1,3.35,13.35 A8.65,8.65 0,0 1,12,4.7 H14.7 M12,2 L14.7,4.7 L12,7.4" />
+</vector>

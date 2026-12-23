@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  uac-core 是一个纯库模块：没有 Activity / Service / Receiver。
+  USB 权限广播接收器由宿主 App（io.uac.core.UacManager）在运行时动态注册，
+  因为 library 无法可靠地声明 "某个具体设备已授权" 的 intent-filter。
+
+  uses-feature 在这里只用于让 merge 后的 manifest 保留 OTG 能力声明；
+  required=false，避免没有 USB host 的设备被市场过滤。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature
+        android:name="android.hardware.usb.host"
+        android:required="false" />
+
+</manifest>

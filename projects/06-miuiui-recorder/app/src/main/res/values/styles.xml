@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 全屏取景：无 ActionBar、深色、锁定窗口尺寸以配合 Camera2 预览 -->
+    <style name="Theme.Recorder" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg_viewfinder</item>
+        <item name="android:colorBackground">@color/bg_viewfinder</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.Transparent" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="Theme.CameraSettings" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/settings_background</item>
+        <item name="android:colorBackground">@color/settings_background</item>
+        <item name="android:colorAccent">@color/settings_accent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/settings_background</item>
+        <item name="android:navigationBarColor">@color/settings_background</item>
+    </style>
+
+    <style name="ThemeOverlay.CameraAccent.Neutral" parent="">
+        <item name="android:colorAccent">@color/settings_text</item>
+    </style>
+    <style name="ThemeOverlay.CameraAccent.Red" parent="">
+        <item name="android:colorAccent">#e4002b</item>
+    </style>
+    <style name="ThemeOverlay.CameraAccent.Amber" parent="">
+        <item name="android:colorAccent">#ffb400</item>
+    </style>
+    <style name="ThemeOverlay.CameraAccent.Coral" parent="">
+        <item name="android:colorAccent">#f87b61</item>
+    </style>
+    <style name="ThemeOverlay.CameraAccent.Green" parent="">
+        <item name="android:colorAccent">#83bb69</item>
+    </style>
+    <style name="ThemeOverlay.CameraAccent.Blue" parent="">
+        <item name="android:colorAccent">@color/settings_accent</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+// Compile the pinned DSP sources without the standalone app, USB or codecs.
+apply plugin: 'java-library'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+sourceSets.main.java {
+    srcDir '../nbrecorder/src/main/java'
+    [
+        'Biquad', 'FxConfig', 'FxProcessor', 'LoudnessMeter', 'PeakLimiter',
+        'PcmProcessor', 'SignalAnalyzer', 'SpectralDenoiser', 'TruePeak', 'LiveFxProcessor',
+        'VoiceGate', 'LimiterWave'
+    ].each { include "com/nbrecorder/audio/${it}.java" }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_full">Apertone</string>
+    <string name="notif_channel_recording">Video recording</string>
+    <string name="notif_recording_title">Camera in use</string>
+    <string name="notif_recording_text">The camera preview and capture service is running</string>
+    <string name="notif_stop">Stop</string>
+    <string name="perm_needed">Camera and microphone access is required to record video</string>
+    <string name="usb_perm_title">USB audio device</string>
+    <string name="usb_perm_granted">USB audio access granted. Direct capture will start with the next recording.</string>
+    <string name="usb_perm_denied">USB access denied. The system microphone will be used for this recording.</string>
+    <string name="perm_denied">Permission denied. This feature is unavailable.</string>
+</resources>

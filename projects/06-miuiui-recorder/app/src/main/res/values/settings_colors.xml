@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="settings_background">#F5F5F7</color>
+    <color name="settings_surface">#FFFFFF</color>
+    <color name="settings_text">#212126</color>
+    <color name="settings_muted">#67676F</color>
+    <color name="settings_accent">#3482FF</color>
+    <color name="settings_divider">#E8E8EC</color>
+    <color name="settings_track">#EAEAEF</color>
+    <color name="settings_pressed">#EEEFF3</color>
+    <color name="settings_selected">#EAF2FF</color>
+    <color name="settings_selected_pressed">#D9E7FF</color>
+    <color name="settings_switch_off">#BDBDC5</color>
+</resources>
