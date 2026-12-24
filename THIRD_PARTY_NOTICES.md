@@ -1,10 +1,14 @@
 # Third-party notices and distribution status
 
-**Distribution rights under review.** The project has no blanket license. Keep original copyright and license notices with each component. Access to this repository does not grant permission to redistribute the combined work.
+## License scope
+
+The [MIT License](LICENSE) covers the original Apertone Recorder code by Amethyst and the NB Recorder code that wanan522z authorized for this port. Retain both copyright notices and the MIT permission notice when distributing copies or substantial portions. Components with separate terms keep those terms. The grant covers code only. Check the individual terms below before reusing artwork, presets, sounds, fonts or other assets.
+
+项目自有代码及晚安授权用于本项目的 NB Recorder 代码采用 [MIT 许可证](LICENSE)。分发副本或实质部分时，请保留双方的版权声明与许可声明。第三方组件沿用各自的许可。图片、预设、音效、字体等素材不在代码许可范围内，请逐项核对。
 
 ## Source and ports
 
-The [NB Recorder source revision](https://github.com/wanan522z/NBRecorder/tree/492ec7b62e4bb61f4f0b6c209bd713e778ba56f5) by wanan522z (晚安) matches the head checked during packaging. We found no project-level source license. Its notices for LAME and libFLAC concern those components. Neither codec is built from NB Recorder by these modules. Permission for modified and unmodified source and compiled distribution remains unresolved.
+The [NB Recorder source revision](https://github.com/wanan522z/NBRecorder/tree/492ec7b62e4bb61f4f0b6c209bd713e778ba56f5) by wanan522z (晚安) matches the head checked during packaging. At this revision we found no project-wide license. The author granted Apertone Recorder permission to publish their code in this port under MIT, including the portions we modified. This permission applies to the author’s contributions here. It does not change the upstream repository’s license or cover material owned by others. The upstream LAME and libFLAC notices concern those codecs. Neither codec is built from NB Recorder by these modules.
 
 The comparison covers the Java DSP sources under nbrecorder and the Java and C++ USB sources in nb-uac. File identity and same-name comparisons are evidence of provenance, not a legal conclusion.
 
@@ -35,8 +39,10 @@ Build tooling includes the [Gradle wrapper](https://github.com/gradle/gradle/blo
 - **Pro presets**. Amethyst describes the built-in preset looks as custom work inspired by Xiaomi Camera. The project renders effect cards from a common illustration supplied by Amethyst. The original 64³ table is an identity transform. The other twelve tables are stored separately from the illustration. A user's imported LUT library is never part of this snapshot.
 - **Shutter sounds**. The project generated four short mechanical clicks programmatically for the m49 settings work. The film, soft, standard and bright sounds use decaying oscillations and seeded noise. Each file is 0.14 seconds of 24 kHz mono 16-bit PCM. All 13,440 samples were checked against the original synthesis parameters. The files are byte-identical to the m49 archive.
 
-## Distribution status
+## Distributing builds
 
-The source repository is public. The project has no overall license. Explicit permission to redistribute the NB Recorder port remains unverified. Retain each component’s notices and check libusb distribution obligations before distributing binaries. The signed APKs remain in the private release repository.
+The [MIT text packaged with the app](projects/06-miuiui-recorder/app/src/main/assets/licenses/Apertone-Recorder.txt) matches the root license. The app also includes a [notice for the converted LUTs](projects/06-miuiui-recorder/app/src/main/assets/licenses/V-Log-Alchemy.txt). Preserve the separate notices for dependencies and assets.
 
-四种快门声由项目在 m49 开发期间用程序合成，现有文件与当时源码归档逐字节一致。项目未指定统一许可证。NB Recorder 移植部分的再分发授权仍待确认。
+Before distributing a binary, review [libusb’s LGPL terms](third_party/libusb-1.0.27/COPYING), especially section 6. The native build compiles libusb sources into libusbaudio. Check that recipients can obtain the corresponding source and relink with a modified library. See the [build guide](docs/BUILD.md). Official signed APKs remain private.
+
+晚安同意 Apertone Recorder 按 MIT 许可发布他享有权利的移植代码。此项许可只适用于本项目中的相关代码。发布二进制文件前，请单独核查 libusb 的源码提供及重新链接要求。正式签名 APK 仍保留在私有发行仓库。

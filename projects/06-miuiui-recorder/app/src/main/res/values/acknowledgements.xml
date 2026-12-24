@@ -7,7 +7,7 @@
     <string name="ack_source">技术来源</string>
     <string name="ack_nb_by">原作者 · wanan522z（晚安）</string>
     <string name="ack_nb">录像直采模块 nb-uac 的部分实现和音频处理模块 nb-dsp 的部分代码源自 NB Recorder。感谢晚安在 Android 专业音频采集领域的开发与贡献。</string>
-    <string name="ack_pending">所用版本未见明确的源码再分发许可，授权情况待确认。</string>
+    <string name="ack_pending">晚安已同意本项目按 MIT 许可证发布他在上述移植部分中享有版权的代码。</string>
     <string name="ack_fsr">60 帧录像的「轻度锐化」改写自 RCAS 算法，用于增强取景和成片中的亮度细节。</string>
     <string name="ack_design">设计灵感</string>
     <string name="ack_xiaomi">部分界面与交互设计受到小米相机及 Xiaomi HyperOS 设计语言的启发。</string>

@@ -7,7 +7,7 @@
     <string name="ack_source">Source code and adaptations</string>
     <string name="ack_nb_by">Original author · wanan522z (晚安)</string>
     <string name="ack_nb">Parts of the nb-uac recording path and nb-dsp audio effects come from NB Recorder. We thank the author for advancing professional audio recording on Android.</string>
-    <string name="ack_pending">Redistribution rights remain unconfirmed. We found no explicit grant for the source version used here.</string>
+    <string name="ack_pending">With permission from wanan522z, this project distributes the author’s code in these modules under the MIT License.</string>
     <string name="ack_fsr">Light sharpening at 60 fps adapts the RCAS algorithm to enhance luminance detail in the viewfinder and recorded video.</string>
     <string name="ack_design">Design inspiration</string>
     <string name="ack_xiaomi">Xiaomi Camera and the design language of Xiaomi HyperOS inspired parts of the interface and its interactions.</string>

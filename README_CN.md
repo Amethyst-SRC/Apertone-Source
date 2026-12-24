@@ -7,7 +7,9 @@ Apertone Recorder 把收音和拍摄放在同一个工作流程里。开录前�
 
 **1.0.1 · 发行源码**　[本地构建](docs/BUILD.md) · [验证记录](docs/VALIDATION.md)
 
-本仓库提供 Android 工程、原生代码、测试与文档。请按需在本地编译 Standard 或 AUX，仓库不提供预编译 APK。请查阅[第三方声明与授权情况](THIRD_PARTY_NOTICES.md)。
+本仓库提供 Android 工程、原生代码、测试和文档。请在本地编译 Standard 或 AUX。此处不提供预编译 APK。
+
+项目自有代码及晚安授权的 NB Recorder 移植代码采用 [MIT 许可证](LICENSE)。第三方组件及素材的许可范围见[第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ## 录一段试片
 

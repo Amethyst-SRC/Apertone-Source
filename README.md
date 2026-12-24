@@ -7,7 +7,9 @@ Apertone Recorder brings the microphone into the camera workflow. Choose the inp
 
 **1.0.1 · Source snapshot**　[Build locally](docs/BUILD.md) · [Validation](docs/VALIDATION.md)
 
-This snapshot contains the Android project, native sources, tests and documentation. Build Standard or AUX locally. No prebuilt APK is distributed here. See [component notices and permissions](THIRD_PARTY_NOTICES.md).
+This repository contains the Android project, native sources, tests and documentation. Build Standard or AUX locally. No prebuilt APKs are hosted here.
+
+Apertone Recorder code and the authorized NB Recorder port are available under the [MIT License](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for component and asset terms.
 
 ## Record a take
 
