@@ -1,9 +1,9 @@
-# Apertone
+# Apertone Recorder
 
 **A camera for Android with direct USB audio and live sound processing.**  
 English · [简体中文](README_CN.md)　/　[Build](docs/BUILD.md)　/　[Device reports](COMPATIBILITY.md)　/　[Changes](CHANGELOG.md)
 
-Apertone brings the microphone into the camera workflow. Choose the input, check the levels and set the sound before recording. In Pro mode, preview a color grade and carry it into your photos or video. The app works locally without an account.
+Apertone Recorder brings the microphone into the camera workflow. Choose the input, check the levels and set the sound before recording. In Pro mode, preview a color grade and carry it into your photos or video. The app works locally without an account.
 
 **1.0.1 · Source snapshot**　[Build locally](docs/BUILD.md) · [Validation](docs/VALIDATION.md)
 
@@ -27,10 +27,10 @@ Real device screenshots from the earlier m159 build, in Chinese. TEST159 is samp
 
 | Variant | Application ID | When to use it |
 | --- | --- | --- |
-| Apertone | `com.miuicam.recorder` | Start here on most devices |
-| Apertone AUX | `com.google.android.GoogleCameraEng` | Test additional camera access on certain devices. Results depend on firmware |
+| Apertone Recorder | `com.miuicam.recorder` | Start here on most devices |
+| Apertone Recorder AUX | `com.google.android.GoogleCameraEng` | Test additional camera access on certain devices. Results depend on firmware |
 
-The two variants have separate settings and LUT libraries. The AUX identifier is retained for upgrades. Apertone is independent of Google and Xiaomi. If the identifier conflicts with another app, use Standard. Keep the same variant when upgrading Recorder. Existing media stays in `DCIM/Recorder`.
+The two variants have separate settings and LUT libraries. The AUX identifier is retained for upgrades. Apertone Recorder is independent of Google and Xiaomi. If the identifier conflicts with another app, use Standard. Keep the same variant when upgrading Recorder. Existing media stays in `DCIM/Recorder`.
 
 A camera and microphone are required. The build targets Android 16 and supports Android 6.0 or newer on ARM64 and ARMv7. USB capture requires USB host support and a compatible interface. A lost USB connection can cause a gap while switching to a system input. [Compatibility and known limits](COMPATIBILITY.md)
 

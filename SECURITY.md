@@ -2,7 +2,7 @@
 
 Report security defects privately to the maintainer through an established private contact channel. Use GitHub private vulnerability reporting if it becomes available. Keep exploit details, keys, personal logs and media out of issues and pull requests.
 
-Apertone requests camera and microphone access for capture. USB permission is granted per device. Media permissions support gallery access, including selected media on newer Android versions. Legacy storage permissions are version-limited. Foreground service and notification permissions support recording. The app manifest disables Android backup and does not request Internet access. Opening a project link hands it to another app.
+Apertone Recorder requests camera and microphone access for capture. USB permission is granted per device. Media permissions support gallery access, including selected media on newer Android versions. Legacy storage permissions are version-limited. Foreground service and notification permissions support recording. The app manifest disables Android backup and does not request Internet access. Opening a project link hands it to another app.
 
 Location is optional. A coordinate stamp is visible in the exported photo. Removing EXIF does not remove visible text. Check both before sharing. Review diagnostics locally, as they can include device, session and media details.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name_full">Apertone</string>
+    <string name="app_name_full">Apertone Recorder</string>
 
     <!-- 前台服务通知 -->
     <string name="notif_channel_recording">录像</string>

@@ -770,7 +770,7 @@ public final class DiagnosticsActivity extends DiagnosticPage {
         try {
             startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
                     .setType(code==ZIP?"application/zip":asJson?"application/json":"text/plain")
-                    .putExtra(Intent.EXTRA_TITLE,"Apertone-"+System.currentTimeMillis()+(code==ZIP?".zip":asJson?".json":".txt")),code);
+                    .putExtra(Intent.EXTRA_TITLE,"Apertone-Recorder-"+System.currentTimeMillis()+(code==ZIP?".zip":asJson?".json":".txt")),code);
         } catch (Exception e) { exportText=null; toast("未找到文档保存工具"); }
     }
 

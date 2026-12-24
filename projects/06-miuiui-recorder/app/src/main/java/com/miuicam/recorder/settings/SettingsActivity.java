@@ -830,7 +830,7 @@ public final class SettingsActivity extends Activity {
         Intent intent = new Intent(export ? Intent.ACTION_CREATE_DOCUMENT : Intent.ACTION_OPEN_DOCUMENT);
         intent.addCategory(Intent.CATEGORY_OPENABLE);
         intent.setType(export ? "application/json" : "*/*");
-        if (export) intent.putExtra(Intent.EXTRA_TITLE, "Apertone-FX.json");
+        if (export) intent.putExtra(Intent.EXTRA_TITLE, "Apertone-Recorder-FX.json");
         try {
             startActivityForResult(intent, export ? EXPORT_FX : IMPORT_FX);
         } catch (android.content.ActivityNotFoundException ex) {

@@ -1,9 +1,9 @@
-# Apertone
+# Apertone Recorder
 
 **支持 USB 音频直采和实时音效处理的 Android 相机。**  
 [English](README.md) · 简体中文　/　[构建](docs/BUILD.md)　/　[设备反馈](COMPATIBILITY.md)　/　[版本记录](CHANGELOG.md)
 
-Apertone 把收音和拍摄放在同一个工作流程里。开录前就能选择麦克风、查看电平、调好声音。专业模式下可以预览调色效果，并将它应用到照片和录像。应用在本机运行，无须注册账号。
+Apertone Recorder 把收音和拍摄放在同一个工作流程里。开录前就能选择麦克风、查看电平、调好声音。专业模式下可以预览调色效果，并将它应用到照片和录像。应用在本机运行，无须注册账号。
 
 **1.0.1 · 发行源码**　[本地构建](docs/BUILD.md) · [验证记录](docs/VALIDATION.md)
 
@@ -27,10 +27,10 @@ Apertone 把收音和拍摄放在同一个工作流程里。开录前就能选�
 
 | 版本 | 应用 ID | 适用情况 |
 | --- | --- | --- |
-| Apertone | `com.miuicam.recorder` | 多数设备优先尝试标准版 |
-| Apertone AUX | `com.google.android.GoogleCameraEng` | 用于测试部分设备的额外镜头访问，实际效果取决于系统固件 |
+| Apertone Recorder | `com.miuicam.recorder` | 多数设备优先尝试标准版 |
+| Apertone Recorder AUX | `com.google.android.GoogleCameraEng` | 用于测试部分设备的额外镜头访问，实际效果取决于系统固件 |
 
-两版各自保存设置和 LUT 库。AUX 沿用原标识以便升级。Apertone 与 Google 及小米均无官方关联。如有包名冲突，请使用标准版。由 Recorder 升级时选择相同变体。为保留历史媒体路径，继续使用 `DCIM/Recorder`。
+两版各自保存设置和 LUT 库。AUX 沿用原标识以便升级。Apertone Recorder 与 Google 及小米均无官方关联。如有包名冲突，请使用标准版。由 Recorder 升级时选择相同变体。为保留历史媒体路径，继续使用 `DCIM/Recorder`。
 
 需要相机和麦克风。目标系统为 Android 16，最低 Android 6.0，支持 ARM64 和 ARMv7。USB 直采需要设备支持 USB Host 并兼容所接声卡。拔出设备后回退到系统输入时可能有短暂间断。详见[兼容性与已知限制](COMPATIBILITY.md)。
 

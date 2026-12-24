@@ -1,4 +1,4 @@
-# Build Apertone · 构建指南
+# Build Apertone Recorder · 构建指南
 
 Clone the entire repository. The Android root is [projects/06-miuiui-recorder](../projects/06-miuiui-recorder), with two dependencies outside it. Open that directory in Android Studio or use the wrapper inside it. Preserve the relative paths to [uac-core](../uac-core) and [libusb](../third_party/libusb-1.0.27).
 
@@ -49,6 +49,6 @@ Change the directory and file name together for AUX or Release. Check the signin
 
 Stable releases use a semantic version, currently **1.0.1**, for this snapshot. Debug builds show **m170** at Android versionCode 170. Set `-PapertoneTestBuild=true` explicitly to produce an m-numbered Release build for testing. The property defaults to false. Keep local test builds separate from stable packages.
 
-Increase the shared Android versionCode before distributing a new build. Reserve a new code when moving from a distributed test build to stable so the app can update. The two package names keep independent upgrade chains. Verify package, certificate, versionName, versionCode and SHA-256 on the actual outputs.
+This display-name revision retains versionCode 170 at the maintainer’s request. Increase the shared Android versionCode for the next version. Reserve a new code when moving from a distributed test build to stable so the app can update. The two package names keep independent upgrade chains. Verify package, certificate, versionName, versionCode and SHA-256 on the actual outputs.
 
-正式版使用三段式版本号，测试版使用 m 加内部编号。每次对外分发新包时，先从上一次分发的编号递增 versionCode。Debug 自动使用测试名。需要按 Release 配置构建测试包时，显式传入上述参数。请核对本地 APK 的包名、版本与签名。
+正式版使用三段式版本号，测试版使用 m 加内部编号。本次仅更名，维持 1.0.1 和 versionCode 170。下次发布新版本时递增内部编号。Debug 自动使用测试名。需要按 Release 配置构建测试包时，显式传入上述参数。请核对本地 APK 的包名、版本与签名。

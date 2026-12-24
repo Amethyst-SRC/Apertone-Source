@@ -1,6 +1,6 @@
 # Third-party notices and distribution status
 
-**Distribution rights under review.** The project has no blanket license. The intended direction is a free, community-maintained release once the outstanding rights are resolved. Keep original copyright and license notices with each component. Access to this repository does not grant permission to redistribute the combined work.
+**Distribution rights under review.** The project has no blanket license. Keep original copyright and license notices with each component. Access to this repository does not grant permission to redistribute the combined work.
 
 ## Source and ports
 
@@ -33,8 +33,10 @@ Build tooling includes the [Gradle wrapper](https://github.com/gradle/gradle/blo
 
 - **Classic and Natural**. The two 33³ source tables match [V-Log-Alchemy by shenmintao](https://github.com/shenmintao/V-Log-Alchemy/tree/e51ba9a23458ff5c316f630b860eb0201139d126/Luts/Leica). The upstream project includes an [Apache 2.0 license](docs/licenses/V-Log-Alchemy-Apache-2.0.txt). The camera project quantized the RGB components to 8 bits and rearranged the data as 1089 × 33 PNG textures, lut_classic.png and lut_natural.png. All 35,937 samples in each texture match the conversion. The debug comparison data relates to those tables. No camera manufacturer endorsement is implied.
 - **Pro presets**. Amethyst describes the built-in preset looks as custom work inspired by Xiaomi Camera. The project renders effect cards from a common illustration supplied by Amethyst. The original 64³ table is an identity transform. The other twelve tables are stored separately from the illustration. A user's imported LUT library is never part of this snapshot.
-- **Shutter sounds**. The film, soft, standard and bright WAV files first appear between the m48 and m49 source snapshots. Each contains 3,360 mono PCM samples at 24 kHz. The four current files match those in m49. The historical project files do not establish authorship or a redistribution license.
+- **Shutter sounds**. The project generated four short mechanical clicks programmatically for the m49 settings work. The film, soft, standard and bright sounds use decaying oscillations and seeded noise. Each file is 0.14 seconds of 24 kHz mono 16-bit PCM. All 13,440 samples were checked against the original synthesis parameters. The files are byte-identical to the m49 archive.
 
-## Before public distribution
+## Distribution status
 
-Resolve permission for the NB Recorder source port and the shutter sounds. Retain the notices for each dependency. Review asset provenance, libusb distribution terms and the diagnostic entry points. A source snapshot includes no APK. The maintainers have not selected an overall project license.
+The source repository is public. The project has no overall license. Explicit permission to redistribute the NB Recorder port remains unverified. Retain each component’s notices and check libusb distribution obligations before distributing binaries. The signed APKs remain in the private release repository.
+
+四种快门声由项目在 m49 开发期间用程序合成，现有文件与当时源码归档逐字节一致。项目未指定统一许可证。NB Recorder 移植部分的再分发授权仍待确认。

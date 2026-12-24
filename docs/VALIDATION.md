@@ -1,6 +1,6 @@
-# Apertone 1.0.1 · Validation / 验证记录
+# Apertone Recorder 1.0.1 · Validation / 验证记录
 
-Android versionCode 170. The application, native code and build inputs match the 1.0.1 source archive used in these local checks. The documentation describes the source distribution.
+Android versionCode 170. The same-version name change updates launcher labels and export filenames. Both build variants were checked again. The earlier device check applies to the original build only.
 
 | Local check | Result | Scope |
 | --- | --- | --- |

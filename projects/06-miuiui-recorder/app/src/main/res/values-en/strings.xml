@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_full">Apertone</string>
+    <string name="app_name_full">Apertone Recorder</string>
     <string name="notif_channel_recording">Video recording</string>
     <string name="notif_recording_title">Camera in use</string>
     <string name="notif_recording_text">The camera preview and capture service is running</string>

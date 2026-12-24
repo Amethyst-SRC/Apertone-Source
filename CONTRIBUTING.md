@@ -1,4 +1,4 @@
-# Contributing to Apertone
+# Contributing to Apertone Recorder
 
 Device testing, translations, documentation, accessibility fixes and focused patches are welcome from contributors. Keep third-party terms with each contribution and check [distribution limits](THIRD_PARTY_NOTICES.md). Resolve terms with the maintainer before contributing code whose licensing is unclear.
 
